@@ -1,1 +1,2 @@
-balance = 1000 ; minimum balance = 500
+balance = 1500
+minimum balance = 500
