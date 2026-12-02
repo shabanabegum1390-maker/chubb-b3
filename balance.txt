@@ -1,3 +1,4 @@
 balance = 1500
 minimum balance = 500
 urgent fix note
+transfer limit = 200
